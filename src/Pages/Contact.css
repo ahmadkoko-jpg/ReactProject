@@ -1,0 +1,116 @@
+.Contact{
+    width: 70%;
+    margin: auto;
+}
+p{
+    font-size: 14px;
+}
+.Contact .input{
+    display: flex;
+    /* text-align: en; */
+    /* align-items: center; */
+    justify-content: center;
+    margin-top: 30px;
+}
+.one{
+    width: 30%;
+    margin: 10px 20px;
+}
+.one .link{
+border: 1px solid gray;
+border-radius: 10px;
+padding:0.1em 1.7em;
+padding-left: 10px;
+}
+.link input{
+    width: 90%;
+    padding: 0.4em;
+    border: 0;
+    outline: 0;
+    font-size: 16px;
+    padding-left: 12px;
+    color:gray  ;
+    background: none;
+}
+.one span{
+    font-size: 14px;
+    position: relative;
+    top: -10px;
+}
+.textarea{
+    position: relative;
+    left: 210px;
+}
+.TextArea{
+    padding: 1em;
+    font-size: 16px;
+    background: none;
+    /* color: white; */
+}
+.textarea h4{
+    margin: 10px 0;
+    font-weight: 400;
+    font-size: 14px;
+}
+.Submit{
+    position: relative;
+    left: 175px;
+   color: white;
+  background-color: blue;
+  width: 90px;
+  height: 32px;
+  border-radius: 12px;
+  outline: 0;
+  border: 0;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin: 20px 0;
+}   
+
+@media (max-width: 768px) {
+
+  .input {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .one {
+    width: 100%;
+  }
+
+  .link {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+
+  .link input {
+    width: 100%;
+    font-size: 14px;
+  }
+  .textarea{
+    position: relative;
+    left: 30px;
+  }
+
+  .Submit{
+        position: relative;
+        left: 10px;
+        
+  }
+  .textarea {
+    width: 100%;
+  }
+
+  .TextArea {
+    width: 100% !important;
+    cols: unset; /* important fix */
+  }
+
+  .Submit {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,28 @@
+    .MainWork{
+        width:70%;
+        margin: auto;
+        margin-top: 130px;
+    }
+    .MainWork p{
+        margin-bottom: 50px;
+    }
+    .cards{
+        display: flex;
+    }
+    .card1 p{
+        position: relative;
+        left: -10px;
+        font-size: 14px;
+        text-align: justify;
+    }
+
+    /* Reponive for mobile Apps */
+    @media (max-width:480px) {
+        .cards{
+            display: flex;
+            flex-direction: column;
+        }.MainWork{
+            position: relative;
+            top: -100px;
+        }
+    }
