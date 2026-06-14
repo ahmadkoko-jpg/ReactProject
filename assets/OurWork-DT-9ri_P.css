@@ -1,0 +1,1 @@
+.MainWork{width:70%;margin:130px auto auto}.MainWork p{margin-bottom:50px}.cards{display:flex}.card1 p{text-align:justify;font-size:14px;position:relative;left:-10px}@media (width<=480px){.cards{flex-direction:column;display:flex}.MainWork{position:relative;top:-100px}}
