@@ -1,4 +1,3 @@
-```jsx
 import React from 'react'
 import './index.css'
 import Navbar from './Components/Navbar.jsx'
@@ -30,3 +29,4 @@ function App() {
 }
 
 export default App
+
