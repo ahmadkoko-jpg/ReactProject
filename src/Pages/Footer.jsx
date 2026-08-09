@@ -22,7 +22,7 @@ function Footer() {
     <button>Subscribe</button>
 </div>
 </div>
-<p className='pas' style={{color : "white"}}>Copyright 2025 © GreatStack - All Right Reserved.</p>
+<p className='pas' style={{color : "white"}}>Made With Love by Zaheer in 2025 - All Right Reserved.</p>
     </div>
   )
 }

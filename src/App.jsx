@@ -16,17 +16,20 @@ function App() {
       <Navbar />
 
       <Routes>
-        <Route path="/" element={<Home />} />
+        {/* Default Home */}
+        <Route index element={<Home />} />
+
         <Route path="/ourwork" element={<OurWork />} />
         <Route path="/ourservices" element={<OurServices />} />
         <Route path="/ourteam" element={<OurTeam />} />
         <Route path="/contact" element={<Contact />} />
+
+        {/* Agar koi unknown route ho to Home */}
+        <Route path="*" element={<Home />} />
       </Routes>
 
-      <Footer />
     </>
   )
 }
 
 export default App
-
